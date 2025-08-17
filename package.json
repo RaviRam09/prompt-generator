@@ -1,7 +1,6 @@
 {
   "name": "backend-prompt-generator",
-  "homepage": "https://RaviRam09.github.io/backend-prompt-generator/",
-  
+  "homepage": "https://RaviRam09.github.io/prompt-generator/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
