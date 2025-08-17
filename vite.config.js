@@ -9,6 +9,6 @@ export default defineConfig({
     extend: {},
   },
   plugins: [react(), tailwindcss()],
-  base: "/backend-prompt-generator/",
+  base: "/prompt-generator/",
   
 })
