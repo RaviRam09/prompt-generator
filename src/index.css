@@ -1,0 +1,10 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* Let Tailwind scan your files for class names */
+@source "./index.html";
+@source "./src/**/*.{js,jsx,ts,tsx}";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
